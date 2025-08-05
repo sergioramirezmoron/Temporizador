@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Temporizador</title>
+  </head>
+
+  <body>
+    <header>
+      <img
+        class="imagen fondo"
+        src="resources/background-header.jpg"
+        alt="imagen fondo"
+      />
+      <h1><a href="index.html" class="titulo">Temporizador</a></h1>
+      <nav class="navigation">
+        <a href="index.html" class="link">Inicio</a>
+        <a href="contacto.html" class="link">Contacto</a>
+        <a href="politica-privacidad.html" class="link">Políticas</a>
+      </nav>
+    </header>
+    <div class="container">
+      <div class="time-display" id="display">00:00:00</div>
+      <div class="inputs">
+        <input type="tel" id="hours" placeholder="Horas" />
+        <input type="tel" id="minutes" placeholder="Minutos" />
+        <input type="tel" id="seconds" placeholder="Segundos" />
+      </div>
+      <div class="buttons">
+        <button id="start">Iniciar</button>
+        <button id="pause" disabled>Pausar</button>
+        <button id="reset">Reiniciar</button>
+      </div>
+    </div>
+    <footer>
+      <div class="container footer-container">
+        <p>&copy; 2025 Temporizador. Todos los derechos reservados.</p>
+        <nav class="footer-nav">
+          <a href="index.html" class="link">Inicio</a> |
+          <a href="contacto.html" class="link">Contacto</a> |
+          <a href="politica-privacidad.html" class="link"
+            >Política de privacidad</a
+          >
+        </nav>
+      </div>
+      <audio id="alarmSound" src="resources/alarm-clock.mp3" preload="auto"></audio>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
